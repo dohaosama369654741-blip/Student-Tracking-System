@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نظام متابعة الطلاب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>نظام متابعة الطلاب</h2>
+
+    <div class="container">
+        <input type="text" id="name" placeholder="اسم الطالب">
+        <input type="number" id="attendance" placeholder="نسبة الحضور">
+
+        <input type="number" id="grade1" placeholder="قواعد البيانات">
+        <input type="number" id="grade2" placeholder="تصميم المواقع">
+        <input type="number" id="grade3" placeholder="نظم المعلومات">
+
+        <button onclick="addStudent()">إضافة طالب</button>
+        <button onclick="mercy()">لجنة الرأفة</button>
+    </div>
+
+    <h3>قائمة الطلاب</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>الاسم</th>
+                <th>المجموع</th>
+                <th>التقدير</th>
+            </tr>
+        </thead>
+        <tbody id="students"></tbody>
+    </table>
+
+    <p id="report"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
